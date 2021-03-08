@@ -1,0 +1,1 @@
+Crie sua realidade de liberdade financeira com as suas ações e atitudes de comprometimento e perseverança.
